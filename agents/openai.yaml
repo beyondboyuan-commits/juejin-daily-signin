@@ -1,0 +1,4 @@
+interface:
+  display_name: "掘金每日签到"
+  short_description: "每天依次检查内置与外部浏览器并安全完成掘金签到"
+  default_prompt: "使用 $juejin-daily-signin 检查并完成今天的掘金签到。"
